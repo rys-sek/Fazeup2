@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // ВАЖНО: замените значение на точное имя УЖЕ СУЩЕСТВУЮЩЕГО основного Worker.
+  // Не используйте имя платёжного Worker и не придумывайте новое имя.
+  "name": "REPLACE_WITH_EXISTING_MAIN_WORKER_NAME",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-13",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fazeup-db",
+      // Вставьте Database ID существующей D1 fazeup-db из Cloudflare.
+      "database_id": "REPLACE_WITH_EXISTING_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
